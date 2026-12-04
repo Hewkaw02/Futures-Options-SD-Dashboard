@@ -1,0 +1,14 @@
+==============================================================================================================
+                                  MASTER TRADING BIAS REPORT (ADVANCED v3.5)                                  
+                                        Date: 2026-12-04 | Time: 1529                                         
+==============================================================================================================
+  Asset    Price        Bias Conf%   IV%  PCR(V) Skew%   Act%   GEX       Wall(R/S)  QualityScore                                                                                                                                                                                                                                                         QualityWarnings
+   Gold  3749.00   Mild BULL   33% 25.3%    0.57 -1.0% 145.5% VOLTL   3725.0/3725.0           0.0      Low Data Quality Alert: Only 0.0% of options have liquid spreads.; Zero Bid detected at 50 strikes (illiquid/deep OTM contracts).; High Flow Instability Warning: Daily volume exceeds 200% of open interest at strikes: [3715.0, 3720.0, 3725.0, 3730.0, 3735.0].
+S&P 500  7339.50 Strong BEAR   50% 27.2%    1.80 +8.6% 321.8% VOLTL   7400.0/7300.0           0.0      Low Data Quality Alert: Only 0.0% of options have liquid spreads.; Zero Bid detected at 50 strikes (illiquid/deep OTM contracts).; High Flow Instability Warning: Daily volume exceeds 200% of open interest at strikes: [7300.0, 7305.0, 7310.0, 7315.0, 7320.0].
+ NASDAQ 27007.25 Strong BEAR   50% 43.0%    2.46 +9.0% 136.4% VOLTL 26975.0/27000.0           0.0 Low Data Quality Alert: Only 0.0% of options have liquid spreads.; Zero Bid detected at 50 strikes (illiquid/deep OTM contracts).; High Flow Instability Warning: Daily volume exceeds 200% of open interest at strikes: [26910.0, 26920.0, 27020.0, 27030.0, 27040.0].
+==============================================================================================================
+Definitions:
+- Conf%: Signal alignment strength
+- Act%: Volume/OI Ratio (Participation)
+- GEX: Market Stability Regime
+==============================================================================================================
