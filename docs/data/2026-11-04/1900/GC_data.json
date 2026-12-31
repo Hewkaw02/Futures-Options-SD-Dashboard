@@ -1,6 +1,6 @@
 {
   "bias": {
-    "price": 3529.5,
+    "price": 3534.5,
     "iv": "96.28%"
   },
   "oi_walls": {
@@ -1594,7 +1594,7 @@
           0.0,
           0.0,
           0.0,
-          3529.5,
+          3534.5,
           0.0
         ]
       ],
@@ -1603,60 +1603,12 @@
     "1h": {
       "ohlcv": [
         [
-          1796061600000,
-          3669.1,
-          3669.4,
-          3658.5,
-          3659.5,
-          0.0
-        ],
-        [
-          1796065200000,
-          3659.7,
-          3662.3,
-          3654.1,
-          3656.2,
-          3504.0
-        ],
-        [
-          1796068800000,
-          3656.4,
-          3660.9,
-          3651.1,
-          3651.7,
-          4332.0
-        ],
-        [
-          1796072400000,
-          3651.4,
-          3655.9,
-          3649.3,
-          3653.2,
-          2234.0
-        ],
-        [
-          1796076000000,
-          3653.2,
-          3653.2,
-          3653.2,
-          3653.2,
-          0.0
-        ],
-        [
-          1796079600000,
-          3653.2,
-          3661.4,
-          3644.2,
-          3644.8,
-          0.0
-        ],
-        [
           1796083200000,
           3645.3,
           3648.6,
           3629.8,
           3637.4,
-          3677.0
+          0.0
         ],
         [
           1796086800000,
@@ -5565,56 +5517,80 @@
         [
           1798650000000,
           3530.7,
-          3531.1,
-          3526.7,
-          3529.5,
-          1626.0
+          3533.8,
+          3524.7,
+          3527.7,
+          6165.0
+        ],
+        [
+          1798653600000,
+          3527.7,
+          3540.4,
+          3527.5,
+          3536.8,
+          6792.0
+        ],
+        [
+          1798657200000,
+          3536.7,
+          3548.2,
+          3531.3,
+          3531.9,
+          6030.0
+        ],
+        [
+          1798660800000,
+          3531.9,
+          3541.9,
+          3528.6,
+          3533.1,
+          4114.0
+        ],
+        [
+          1798664400000,
+          3533.5,
+          3538.1,
+          3531.2,
+          3537.0,
+          1819.0
+        ],
+        [
+          1798668000000,
+          3537.7,
+          3537.7,
+          3537.7,
+          3537.7,
+          0.0
+        ],
+        [
+          1798671600000,
+          3538.4,
+          3538.9,
+          3534.5,
+          3534.5,
+          62.0
         ]
       ],
       "vwap": [
         [
-          1796061600000,
+          1796083200000,
           null
         ],
         [
-          1796065200000,
-          3657.53
-        ],
-        [
-          1796068800000,
-          3655.89
-        ],
-        [
-          1796072400000,
-          3655.21
-        ],
-        [
-          1796076000000,
-          3655.21
-        ],
-        [
-          1796079600000,
-          3655.21
-        ],
-        [
-          1796083200000,
-          3650.77
-        ],
-        [
           1796086800000,
-          3642.57
+          3628.47
         ],
         [
           1796090400000,
-          3641.14
+          3631.01
         ],
         [
           1796094000000,
-          3642.89
+          3636.27
         ],
         [
           1796097600000,
-          3644.44
+          3639.79
         ],
         [
           1796101200000,
@@ -7554,7 +7530,31 @@
         ],
         [
           1798650000000,
-          3553.83
+          3552.15
+        ],
+        [
+          1798653600000,
+          3550.59
+        ],
+        [
+          1798657200000,
+          3549.59
+        ],
+        [
+          1798660800000,
+          3548.87
+        ],
+        [
+          1798664400000,
+          3548.58
+        ],
+        [
+          1798668000000,
+          3548.58
+        ],
+        [
+          1798671600000,
+          3548.58
         ]
       ]
     }
@@ -8200,25 +8200,25 @@
           0.0,
           0.0,
           0.0,
-          3529.5
+          3534.5
         ]
       }
     ]
   },
   "sd_bands": {
-    "price": 3529.5,
-    "sd1": 177.87,
+    "price": 3534.5,
+    "sd1": 178.12,
     "daily_vol_pct": 5.04,
     "levels": {
-      "+1SD": 3707.37,
-      "+2SD": 3885.23,
-      "+3SD": 4063.1,
-      "-1SD": 3351.63,
-      "-2SD": 3173.77,
-      "-3SD": 2995.9
+      "+1SD": 3712.62,
+      "+2SD": 3890.74,
+      "+3SD": 4068.86,
+      "-1SD": 3356.38,
+      "-2SD": 3178.26,
+      "-3SD": 3000.14
     }
   },
-  "sd_step": 177.86645333463096,
+  "sd_step": 178.11842451090897,
   "intraday_levels": {
     "oi_resistances": [
       [
@@ -8581,11 +8581,11 @@
   ],
   "vrp": {
     "iv_pct": 96.28,
-    "rv_pct": 26.23,
-    "vrp_pct": 70.05,
+    "rv_pct": 26.16,
+    "vrp_pct": 70.12,
     "regime": "EXPENSIVE",
     "signal": "SELL_PREMIUM",
-    "description": "Implied Vol (96.28%) > Realized Vol (26.23%). Net option sellers capture rich premium."
+    "description": "Implied Vol (96.28%) > Realized Vol (26.16%). Net option sellers capture rich premium."
   },
   "skew_dynamics": {
     "risk_reversal_25d": 21.41,
@@ -8653,15 +8653,15 @@
   },
   "alerts": [
     {
-      "timestamp": "2026-12-30 18:11 UTC",
+      "timestamp": "2026-12-31 00:14 UTC",
       "asset": "GC",
       "severity": "INFO",
       "category": "VRP_RICH",
-      "title": "\ud83d\udc8e Rich Option Premiums (VRP: +70.0%)",
+      "title": "\ud83d\udc8e Rich Option Premiums (VRP: +70.1%)",
       "detail": "Implied Volatility heavily overprices realized movement. Premium selling favored."
     },
     {
-      "timestamp": "2026-12-30 18:11 UTC",
+      "timestamp": "2026-12-31 00:14 UTC",
       "asset": "GC",
       "severity": "WARNING",
       "category": "UNUSUAL_FLOW",
@@ -8673,17 +8673,17 @@
     "matrix": {
       "GC": {
         "GC": 1.0,
-        "ES": 0.5793639067161676,
-        "NQ": 0.6231572128477056
+        "ES": 0.5789816338545184,
+        "NQ": 0.6232891244774384
       },
       "ES": {
-        "GC": 0.5793639067161676,
+        "GC": 0.5789816338545184,
         "ES": 1.0,
-        "NQ": 0.9673253157542717
+        "NQ": 0.9671099802830037
       },
       "NQ": {
-        "GC": 0.6231572128477056,
-        "ES": 0.9673253157542717,
+        "GC": 0.6232891244774384,
+        "ES": 0.9671099802830037,
         "NQ": 1.0
       }
     },
@@ -8695,84 +8695,84 @@
     "description": "Normal inter-market correlation (ES/NQ: 0.97, GC/ES: 0.58)."
   },
   "scenarios": {
-    "base_price": 3529.5,
-    "base_gex": 1500704.75,
-    "base_dex": 517593724.16,
+    "base_price": 3534.5,
+    "base_gex": 1528775.82,
+    "base_dex": 518541542.15,
     "scenarios": [
       {
         "shift_pct": -3.0,
-        "hypo_price": 3423.62,
-        "total_gex": 978312.18,
-        "total_dex": 498390703.06,
+        "hypo_price": 3428.46,
+        "total_gex": 999119.63,
+        "total_dex": 499236799.25,
         "gex_regime": "STABLE (Positive Gamma)",
-        "vanna_exposure": 6330.88,
-        "dealer_delta_hedge_demand": -19203021.1
+        "vanna_exposure": 6440.22,
+        "dealer_delta_hedge_demand": -19304742.9
       },
       {
         "shift_pct": -2.0,
-        "hypo_price": 3458.91,
-        "total_gex": 1136627.39,
-        "total_dex": 504617272.06,
+        "hypo_price": 3463.81,
+        "total_gex": 1159874.05,
+        "total_dex": 505494789.02,
         "gex_regime": "STABLE (Positive Gamma)",
-        "vanna_exposure": 7156.18,
-        "dealer_delta_hedge_demand": -12976452.1
+        "vanna_exposure": 7276.17,
+        "dealer_delta_hedge_demand": -13046753.13
       },
       {
         "shift_pct": -1.0,
-        "hypo_price": 3494.2,
-        "total_gex": 1310933.2,
-        "total_dex": 511013532.76,
+        "hypo_price": 3499.16,
+        "total_gex": 1336637.1,
+        "total_dex": 511924977.59,
         "gex_regime": "STABLE (Positive Gamma)",
-        "vanna_exposure": 8049.27,
-        "dealer_delta_hedge_demand": -6580191.4
+        "vanna_exposure": 8179.78,
+        "dealer_delta_hedge_demand": -6616564.56
       },
       {
         "shift_pct": 0.0,
-        "hypo_price": 3529.5,
-        "total_gex": 1500704.75,
-        "total_dex": 517593724.16,
+        "hypo_price": 3534.5,
+        "total_gex": 1528775.82,
+        "total_dex": 518541542.15,
         "gex_regime": "STABLE (Positive Gamma)",
-        "vanna_exposure": 9007.32,
+        "vanna_exposure": 9148.21,
         "dealer_delta_hedge_demand": -0.0
       },
       {
         "shift_pct": 1.0,
-        "hypo_price": 3564.8,
-        "total_gex": 1704777.87,
-        "total_dex": 524370927.12,
+        "hypo_price": 3569.84,
+        "total_gex": 1735074.22,
+        "total_dex": 525357413.27,
         "gex_regime": "STABLE (Positive Gamma)",
-        "vanna_exposure": 10030.82,
-        "dealer_delta_hedge_demand": 6777202.96
+        "vanna_exposure": 10183.22,
+        "dealer_delta_hedge_demand": 6815871.12
       },
       {
         "shift_pct": 2.0,
-        "hypo_price": 3600.09,
-        "total_gex": 1922174.5,
-        "total_dex": 531356791.12,
+        "hypo_price": 3605.19,
+        "total_gex": 1954709.66,
+        "total_dex": 532384128.9,
         "gex_regime": "STABLE (Positive Gamma)",
-        "vanna_exposure": 11135.63,
-        "dealer_delta_hedge_demand": 13763066.96
+        "vanna_exposure": 11304.29,
+        "dealer_delta_hedge_demand": 13842586.75
       },
       {
         "shift_pct": 3.0,
-        "hypo_price": 3635.38,
-        "total_gex": 2154113.05,
-        "total_dex": 538562630.25,
+        "hypo_price": 3640.54,
+        "total_gex": 2189475.31,
+        "total_dex": 539633231.49,
         "gex_regime": "STABLE (Positive Gamma)",
-        "vanna_exposure": 12370.01,
-        "dealer_delta_hedge_demand": 20968906.09
+        "vanna_exposure": 12566.08,
+        "dealer_delta_hedge_demand": 21091689.34
       }
     ],
     "vanna_rally_scenarios": [
       {
         "iv_shift_pct": -5.0,
-        "dealer_rebalance_usd": -1506219.35,
+        "dealer_rebalance_usd": -1532919.75,
         "dealer_rebalance_contracts": -4.3,
         "vanna_rally_direction": "SELL_UNDERLYING"
       },
       {
         "iv_shift_pct": -2.5,
-        "dealer_rebalance_usd": -774106.65,
+        "dealer_rebalance_usd": -787562.95,
         "dealer_rebalance_contracts": -2.2,
         "vanna_rally_direction": "SELL_UNDERLYING"
       },
@@ -8784,14 +8784,14 @@
       },
       {
         "iv_shift_pct": 2.5,
-        "dealer_rebalance_usd": 815438.22,
+        "dealer_rebalance_usd": 829181.35,
         "dealer_rebalance_contracts": 2.3,
         "vanna_rally_direction": "BUY_UNDERLYING (Vanna Rally)"
       },
       {
         "iv_shift_pct": 5.0,
-        "dealer_rebalance_usd": 1672817.36,
-        "dealer_rebalance_contracts": 4.7,
+        "dealer_rebalance_usd": 1700780.99,
+        "dealer_rebalance_contracts": 4.8,
         "vanna_rally_direction": "BUY_UNDERLYING (Vanna Rally)"
       }
     ],
@@ -8801,57 +8801,57 @@
     "pin_score": 0.0,
     "gamma_concentration_pct": 0.0,
     "pinning_zone": [
-      3511.9,
-      3547.1
+      3516.8,
+      3552.2
     ],
-    "pin_target_strike": 3529.5,
+    "pin_target_strike": 3534.5,
     "pin_magnet_active": false,
     "description": "Low pin risk (DTE 5.0d). Market is free-floating away from expiry compression.",
     "pin_probabilities": [
       {
         "strike": 3875.0,
         "open_interest": 45,
-        "probability_pct": 4.21
+        "probability_pct": 4.16
       },
       {
         "strike": 3880.0,
         "open_interest": 16,
-        "probability_pct": 1.48
+        "probability_pct": 1.46
       },
       {
         "strike": 3885.0,
         "open_interest": 18,
-        "probability_pct": 1.63
+        "probability_pct": 1.62
       },
       {
         "strike": 3890.0,
         "open_interest": 30,
-        "probability_pct": 2.67
+        "probability_pct": 2.64
       },
       {
         "strike": 3895.0,
         "open_interest": 15,
-        "probability_pct": 1.3
+        "probability_pct": 1.29
       },
       {
         "strike": 3900.0,
         "open_interest": 110,
-        "probability_pct": 9.29
+        "probability_pct": 9.23
       },
       {
         "strike": 3905.0,
         "open_interest": 41,
-        "probability_pct": 3.35
+        "probability_pct": 3.34
       },
       {
         "strike": 3910.0,
         "open_interest": 29,
-        "probability_pct": 2.46
+        "probability_pct": 2.42
       },
       {
         "strike": 3915.0,
         "open_interest": 30,
-        "probability_pct": 2.51
+        "probability_pct": 2.48
       },
       {
         "strike": 3920.0,
@@ -8861,62 +8861,62 @@
       {
         "strike": 3925.0,
         "open_interest": 135,
-        "probability_pct": 11.01
+        "probability_pct": 10.88
       },
       {
         "strike": 3930.0,
         "open_interest": 49,
-        "probability_pct": 3.93
+        "probability_pct": 3.89
       },
       {
         "strike": 3935.0,
         "open_interest": 77,
-        "probability_pct": 6.05
+        "probability_pct": 5.99
       },
       {
         "strike": 3940.0,
         "open_interest": 54,
-        "probability_pct": 4.15
+        "probability_pct": 4.11
       },
       {
         "strike": 3945.0,
         "open_interest": 77,
-        "probability_pct": 3.74
+        "probability_pct": 3.79
       },
       {
         "strike": 3950.0,
         "open_interest": 123,
-        "probability_pct": 9.08
+        "probability_pct": 9.01
       },
       {
         "strike": 3955.0,
         "open_interest": 35,
-        "probability_pct": 2.53
+        "probability_pct": 2.51
       },
       {
         "strike": 3960.0,
         "open_interest": 39,
-        "probability_pct": 2.74
+        "probability_pct": 2.73
       },
       {
         "strike": 3965.0,
         "open_interest": 47,
-        "probability_pct": 1.25
+        "probability_pct": 1.29
       },
       {
         "strike": 3970.0,
         "open_interest": 33,
-        "probability_pct": 2.18
+        "probability_pct": 2.17
       },
       {
         "strike": 3975.0,
         "open_interest": 100,
-        "probability_pct": 1.69
+        "probability_pct": 1.77
       },
       {
         "strike": 3980.0,
         "open_interest": 26,
-        "probability_pct": 1.59
+        "probability_pct": 1.58
       },
       {
         "strike": 3985.0,
@@ -8931,22 +8931,22 @@
       {
         "strike": 3995.0,
         "open_interest": 37,
-        "probability_pct": 0.15
+        "probability_pct": 0.16
       },
       {
         "strike": 4000.0,
         "open_interest": 439,
-        "probability_pct": 1.04
+        "probability_pct": 1.14
       },
       {
         "strike": 4005.0,
         "open_interest": 19,
-        "probability_pct": 0.82
+        "probability_pct": 0.83
       },
       {
         "strike": 4010.0,
         "open_interest": 47,
-        "probability_pct": 1.75
+        "probability_pct": 1.77
       },
       {
         "strike": 4015.0,
@@ -8956,12 +8956,12 @@
       {
         "strike": 4020.0,
         "open_interest": 11,
-        "probability_pct": 0.26
+        "probability_pct": 0.27
       },
       {
         "strike": 4025.0,
         "open_interest": 103,
-        "probability_pct": 1.76
+        "probability_pct": 1.82
       },
       {
         "strike": 4030.0,
@@ -8971,7 +8971,7 @@
       {
         "strike": 4035.0,
         "open_interest": 26,
-        "probability_pct": 0.16
+        "probability_pct": 0.17
       },
       {
         "strike": 4040.0,
@@ -8986,7 +8986,7 @@
       {
         "strike": 4050.0,
         "open_interest": 267,
-        "probability_pct": 0.04
+        "probability_pct": 0.05
       },
       {
         "strike": 4055.0,
@@ -9081,7 +9081,7 @@
       {
         "strike": 4150.0,
         "open_interest": 155,
-        "probability_pct": 0.71
+        "probability_pct": 0.74
       },
       {
         "strike": 4155.0,
@@ -9106,7 +9106,7 @@
       {
         "strike": 4175.0,
         "open_interest": 83,
-        "probability_pct": 0.11
+        "probability_pct": 0.12
       },
       {
         "strike": 4180.0,
@@ -9121,12 +9121,12 @@
       {
         "strike": 4195.0,
         "open_interest": 4,
-        "probability_pct": 0.01
+        "probability_pct": 0.02
       },
       {
         "strike": 4200.0,
         "open_interest": 317,
-        "probability_pct": 4.25
+        "probability_pct": 4.33
       },
       {
         "strike": 4205.0,
@@ -9136,7 +9136,7 @@
       {
         "strike": 4225.0,
         "open_interest": 292,
-        "probability_pct": 2.48
+        "probability_pct": 2.55
       },
       {
         "strike": 4230.0,
@@ -9146,12 +9146,12 @@
       {
         "strike": 4250.0,
         "open_interest": 88,
-        "probability_pct": 0.38
+        "probability_pct": 0.4
       },
       {
         "strike": 4275.0,
         "open_interest": 62,
-        "probability_pct": 1.04
+        "probability_pct": 1.05
       }
     ],
     "most_likely_pin_strike": 3925.0,
@@ -9159,93 +9159,93 @@
       {
         "strike": 3925.0,
         "open_interest": 135,
-        "probability_pct": 11.01
+        "probability_pct": 10.88
       },
       {
         "strike": 3900.0,
         "open_interest": 110,
-        "probability_pct": 9.29
+        "probability_pct": 9.23
       },
       {
         "strike": 3950.0,
         "open_interest": 123,
-        "probability_pct": 9.08
+        "probability_pct": 9.01
       }
     ]
   },
   "monte_carlo": {
-    "spot": 3529.5,
+    "spot": 3534.5,
     "iv_pct": 96.28,
     "cones": [
       {
         "day": 1,
-        "p5": 3228.8,
-        "p10": 3303.2,
-        "p25": 3408.6,
-        "p50": 3524.7,
-        "p75": 3646.6,
-        "p90": 3758.8,
-        "p95": 3827.8
+        "p5": 3233.4,
+        "p10": 3307.8,
+        "p25": 3413.4,
+        "p50": 3529.7,
+        "p75": 3651.7,
+        "p90": 3764.2,
+        "p95": 3833.2
       },
       {
         "day": 3,
-        "p5": 3049.7,
-        "p10": 3138.6,
-        "p25": 3311.9,
-        "p50": 3515.8,
-        "p75": 3733.9,
-        "p90": 3940.7,
-        "p95": 4069.8
+        "p5": 3054.1,
+        "p10": 3143.0,
+        "p25": 3316.6,
+        "p50": 3520.7,
+        "p75": 3739.2,
+        "p90": 3946.3,
+        "p95": 4075.6
       },
       {
         "day": 5,
-        "p5": 2903.6,
-        "p10": 3022.0,
-        "p25": 3248.6,
-        "p50": 3508.2,
-        "p75": 3783.8,
-        "p90": 4075.1,
-        "p95": 4245.9
+        "p5": 2907.7,
+        "p10": 3026.3,
+        "p25": 3253.2,
+        "p50": 3513.1,
+        "p75": 3789.2,
+        "p90": 4080.8,
+        "p95": 4251.9
       },
       {
         "day": 10,
-        "p5": 2692.4,
-        "p10": 2858.5,
-        "p25": 3130.7,
-        "p50": 3508.9,
-        "p75": 3894.3,
-        "p90": 4299.9,
-        "p95": 4537.3
+        "p5": 2696.2,
+        "p10": 2862.5,
+        "p25": 3135.2,
+        "p50": 3513.9,
+        "p75": 3899.8,
+        "p90": 4306.0,
+        "p95": 4543.7
       },
       {
         "day": 15,
-        "p5": 2513.1,
-        "p10": 2702.3,
-        "p25": 3051.1,
-        "p50": 3470.1,
-        "p75": 3984.1,
-        "p90": 4488.2,
-        "p95": 4812.6
+        "p5": 2516.6,
+        "p10": 2706.2,
+        "p25": 3055.4,
+        "p50": 3475.0,
+        "p75": 3989.7,
+        "p90": 4494.6,
+        "p95": 4819.4
       },
       {
         "day": 20,
-        "p5": 2345.8,
-        "p10": 2601.1,
-        "p25": 2961.6,
-        "p50": 3459.3,
-        "p75": 4023.5,
-        "p90": 4626.4,
-        "p95": 5016.4
+        "p5": 2349.2,
+        "p10": 2604.8,
+        "p25": 2965.8,
+        "p50": 3464.2,
+        "p75": 4029.2,
+        "p90": 4632.9,
+        "p95": 5023.5
       },
       {
         "day": 30,
-        "p5": 2136.1,
-        "p10": 2379.0,
-        "p25": 2805.3,
-        "p50": 3417.7,
-        "p75": 4112.9,
-        "p90": 4881.6,
-        "p95": 5458.0
+        "p5": 2139.1,
+        "p10": 2382.4,
+        "p25": 2809.2,
+        "p50": 3422.5,
+        "p75": 4118.8,
+        "p90": 4888.5,
+        "p95": 5465.8
       }
     ],
     "barrier_odds": {
